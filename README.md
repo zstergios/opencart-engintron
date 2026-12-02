@@ -22,3 +22,5 @@ All hosting packages have APCU / MEMCACHED / NGINIX on CPANEL with MULTIPLE PHP 
 Also we use CLOUDLINUX for limiting the over usage of heavy websites that does not respect the shared hosting evniroment and CAGE FS adds extra security layer to all hosting accounts 
 
 please visit our website at https://web-expert.gr/en
+
+<!-- last maintained: 2026-12-02 -->
